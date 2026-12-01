@@ -497,6 +497,17 @@ ol {
   isolation: isolate;
 }
 
+.hero__art {
+  position: absolute;
+  z-index: 0;
+  top: 1.5rem;
+  right: -2.5rem;
+  width: clamp(11rem, 36vw, 19rem);
+  height: auto;
+  opacity: 0.17;
+  pointer-events: none;
+}
+
 .hero::before {
   content: "";
   position: absolute;
@@ -519,6 +530,8 @@ ol {
 }
 
 .hero__inner {
+  position: relative;
+  z-index: 1;
   display: grid;
   gap: 2rem;
 }
@@ -622,6 +635,14 @@ ol {
     grid-template-columns: minmax(0, 1.5fr) minmax(18rem, 0.7fr);
     align-items: center;
     gap: 3rem;
+  }
+
+  .hero__art {
+    top: auto;
+    right: 8%;
+    bottom: 1rem;
+    width: clamp(15rem, 24vw, 21rem);
+    opacity: 0.32;
   }
 }
 

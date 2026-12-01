@@ -153,6 +153,7 @@ export function buildSite({ root = ROOT, outDir = path.join(ROOT, 'dist'), log =
         );
 
   const homeBody = `<section class="hero">
+  <img class="hero__art" src="/images/hope-in-motion.svg" alt="" width="320" height="260" fetchpriority="low">
   <div class="container hero__inner">
     <div class="hero__copy">
       <p class="hero__eyebrow">${esc(hero.eyebrow)}</p>
@@ -552,7 +553,7 @@ ${donatePanel(site, donate)}
 
   const sitemapRoutes = routes.filter((route) => route !== '/404.html');
   const sitemap = `<?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemap.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 ${sitemapRoutes
   .map((route) => `  <url><loc>${esc(absoluteUrl(site.url, route))}</loc></url>`)
   .join('\n')}

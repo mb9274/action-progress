@@ -31,9 +31,16 @@ function mime(file) {
 }
 
 function safeJoin(base, requestPath) {
-  const decoded = decodeURIComponent(requestPath.split('?')[0]);
-  const target = path.normalize(path.join(base, decoded));
-  if (!target.startsWith(base)) return null;
+  let decoded;
+  try {
+    decoded = decodeURIComponent(requestPath.split('?')[0]);
+  } catch {
+    return null;
+  }
+
+  const target = path.resolve(base, `.${path.sep}${decoded.replace(/^[/\\]+/, '')}`);
+  const relative = path.relative(base, target);
+  if (relative === '..' || relative.startsWith(`..${path.sep}`) || path.isAbsolute(relative)) return null;
   return target;
 }
 

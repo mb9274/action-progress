@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 260" role="img" aria-labelledby="title desc">
+  <title id="title">A hopeful community in motion</title>
+  <desc id="desc">A bright sun rises over three abstract figures, with gently moving leaves and stars.</desc>
+  <style>
+    .sun { animation: rise 6s ease-in-out infinite alternate; transform-origin: 160px 112px; }
+    .leaf-a { animation: sway 4s ease-in-out infinite alternate; transform-origin: 55px 175px; }
+    .leaf-b { animation: sway 5s ease-in-out infinite alternate-reverse; transform-origin: 265px 175px; }
+    .spark { animation: twinkle 2.4s ease-in-out infinite alternate; }
+    .spark:nth-of-type(2) { animation-delay: .8s; }
+    .spark:nth-of-type(3) { animation-delay: 1.4s; }
+    @keyframes rise { from { transform: translateY(8px); } to { transform: translateY(-8px); } }
+    @keyframes sway { from { transform: rotate(-5deg); } to { transform: rotate(5deg); } }
+    @keyframes twinkle { from { opacity: .35; transform: scale(.8); } to { opacity: 1; transform: scale(1.12); } }
+    @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; } }
+  </style>
+  <circle class="sun" cx="160" cy="110" r="74" fill="#f2b705" opacity=".95"/>
+  <path d="M80 156a80 80 0 0 1 160 0" fill="none" stroke="#fff9ec" stroke-width="3" opacity=".75"/>
+  <path class="leaf-a" d="M55 175c-22-23-23-43-3-57 17 18 18 37 3 57Zm2-4c-2-16-2-31-2-45" fill="none" stroke="#75d49c" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path class="leaf-b" d="M265 175c22-23 23-43 3-57-17 18-18 37-3 57Zm-2-4c2-16 2-31 2-45" fill="none" stroke="#75d49c" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <g fill="#16204a">
+    <circle cx="115" cy="151" r="12"/><path d="M96 195c1-21 8-32 19-32s18 11 19 32z"/>
+    <circle cx="160" cy="142" r="14"/><path d="M137 195c1-25 9-38 23-38s22 13 23 38z"/>
+    <circle cx="205" cy="151" r="12"/><path d="M186 195c1-21 8-32 19-32s18 11 19 32z"/>
+  </g>
+  <path d="M83 204h154" stroke="#fff9ec" stroke-width="4" stroke-linecap="round" opacity=".9"/>
+  <path class="spark" d="m83 89 3 8 8 3-8 3-3 8-3-8-8-3 8-3z" fill="#fff9ec"/>
+  <path class="spark" d="m237 77 2 6 6 2-6 2-2 6-2-6-6-2 6-2z" fill="#fff9ec"/>
+  <circle class="spark" cx="108" cy="68" r="3" fill="#fff9ec"/>
+</svg>
