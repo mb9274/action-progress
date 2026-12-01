@@ -8,7 +8,7 @@ edit HTML or CSS to update the site.
 - `home.json` — hero and home-page copy.
 - `impact.json` — verified impact numbers and photo gallery.
 - `pages/*.md` — About, Our work, Impact, News, Get involved, Contact and Privacy pages.
-- `work/*.md` — the two focus-area pages.
+- `work/*.md` — the focus-area pages, including youth education and future skills.
 - `stories/*.md` — beneficiary stories. Leave `published: false` until consent is confirmed.
 - `news/*.md` — news and activity updates.
 

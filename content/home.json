@@ -1,15 +1,15 @@
 {
   "hero": {
     "eyebrow": "Brookfields, west end of Freetown",
-    "title": "Supporting less privileged girls, mothers and children.",
-    "text": "Action for Progress is a charitable organization working through advocacy, donation and sensitization, with a focus on girl child education and the child and maternal death rate.",
+    "title": "Supporting girls, young people, mothers and children.",
+    "text": "Action for Progress is a charitable organization working through advocacy, donation and sensitization. We are also developing a youth education focus that includes technology and digital skills.",
     "primaryCta": { "label": "Donate", "href": "/get-involved/#donate" },
     "secondaryCta": { "label": "Get involved", "href": "/get-involved/" }
   },
   "intro": {
     "eyebrow": "Who we are",
-    "title": "A local organization with two clear focus areas.",
-    "text": "We support less privileged girls, mothers and children in our community. Our work is delivered through advocacy, donation and sensitization."
+    "title": "A local organization with three focus areas.",
+    "text": "We support girls, mothers and children in our community, and are developing a youth education focus around technology and digital skills. Our work is delivered through advocacy, donation and sensitization."
   },
   "how": {
     "eyebrow": "How we work",
